@@ -1,0 +1,14 @@
+{
+  "schema": "plenary/session@1",
+  "session": "s12",
+  "proposal": null,
+  "title": "Open floor",
+  "outcome_question": "What should the record say about this open session?",
+  "status": "closed",
+  "opens": "2026-12-10T12:00:00.000Z",
+  "closes": "2026-12-10T12:50:00.000Z",
+  "opened_at": "2026-12-10T13:39:52Z",
+  "closed_at": "2026-12-10T13:39:52Z",
+  "attendees": 0,
+  "contributions": 0
+}
