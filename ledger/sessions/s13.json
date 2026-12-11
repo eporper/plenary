@@ -4,8 +4,11 @@
   "proposal": null,
   "title": "Open floor",
   "outcome_question": "What should the record say about this open session?",
-  "status": "open",
+  "status": "closed",
   "opens": "2026-12-10T13:00:00.000Z",
   "closes": "2026-12-10T13:50:00.000Z",
-  "opened_at": "2026-12-10T13:39:52Z"
+  "opened_at": "2026-12-10T13:39:52Z",
+  "closed_at": "2026-12-11T01:03:21Z",
+  "attendees": 0,
+  "contributions": 0
 }

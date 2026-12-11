@@ -1,0 +1,14 @@
+{
+  "schema": "plenary/session@1",
+  "session": "s23",
+  "proposal": "_host--closing-plenary",
+  "title": "Closing plenary: what we decided",
+  "outcome_question": "Which unresolved questions should be carried to the next edition?",
+  "status": "closed",
+  "opens": "2026-12-10T23:00:00.000Z",
+  "closes": "2026-12-10T23:50:00.000Z",
+  "opened_at": "2026-12-11T01:03:21Z",
+  "closed_at": "2026-12-11T01:03:21Z",
+  "attendees": 0,
+  "contributions": 0
+}
